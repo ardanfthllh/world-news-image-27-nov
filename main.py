@@ -11,6 +11,7 @@ no timestamps — two runs write identical bytes to /output/entry.png
 import math
 import os
 
+# Gate: PNG ≤1 MiB, ≤1024x1024, deterministic — two runs write identical bytes.
 from PIL import Image, ImageDraw, ImageFont
 
 W, H = 1024, 1024
